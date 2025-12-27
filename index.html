@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Happy 1st Anniversary </title>
+<link rel="stylesheet" href="style.css">
+</head> 
+<body>
+<div class="card" role="main">
+  <header>
+    <h1>HAPPY 1st ANNIVERSARY</h1>
+    <p class="sub">Lilies, petals, a bunny & a kitten — add your video and music 🎵</p>
+  </header>
+
+  <div class="stage" id="stage">
+
+    <!-- Slideshow -->
+    <div class="slides" id="slides" aria-live="polite">
+
+      <section class="slide active" data-index="1">
+        <div class="slide-inner">
+          <h2>Happy 1st Anniversary, <span class="name">Sara</span> ❤️</h2>
+          <p class="lead">One year down, forever to go — thank you for every smile, every day.</p>
+
+        </div>
+      </section>
+
+      <section class="slide" data-index="2">
+        <div class="slide-inner split">
+          <div class="text">
+            <h3>Our favorite moments</h3>
+            <p>From the fort to late night walk on the beach </p>
+          </div>
+          <div class="photo-wrap">
+            <div class="photo-grid" id="photoGrid" aria-label="Our favorite moments gallery">
+              <img src="assets/assets image/AS.jpeg" alt="AS photo 1" class="photo gallery">
+              <img src="assets/assets image/AS2.jpeg" alt="AS photo 2" class="photo gallery">
+              <img src="assets/assets image/AS3.jpeg" alt="AS photo 3" class="photo gallery">
+              <img src="assets/assets image/AS4.jpeg" alt="AS photo 4" class="photo gallery">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" data-index="3">
+        <div class="slide-inner">
+          <h3>Why I love you</h3>
+          <ul class="reasons">
+            <li>Your laugh that brightens any day</li>
+            <li>Your kindness and patience</li>
+            <li>Your Anger and the love behind it</li>
+            <li>The way you make me feel loved and appreciated</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="slide" data-index="4">
+        <div class="slide-inner">
+          <h3>Remember when...</h3>
+          <p class="memory">when we were sitting near the park and i saw you blush and smile — I knew then I never wanted to let go. Your smile is my strenght and weakness</p>
+        </div>
+      </section>
+
+      <section class="slide" data-index="5">
+        <div class="slide-inner">
+          <h3>A promise</h3>
+          <p class="promise">Sara, My love I promise to laugh with you, support you, Cherish you, and love you more every day.</p>
+          <button id="surpriseBtn" class="btn primary">Surprise 🎉</button>
+        </div>
+      </section>
+
+
+    </div>
+
+    <!-- navigation -->
+    <nav class="slide-controls" aria-hidden="false">
+      <button class="nav-btn" id="prev">◀</button>
+      <div class="dots" id="dots" role="tablist" aria-label="Slides"></div>
+      <button class="nav-btn" id="next">▶</button>
+    </nav>
+
+    <!-- decorations: keep animals -->
+    <div class="animal bunny" aria-hidden="true">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img">
+        <g fill="#fff" stroke="#e9cfd2" stroke-width="1.6">
+          <ellipse cx="34" cy="38" rx="13" ry="18"/>
+          <ellipse cx="66" cy="38" rx="13" ry="18"/>
+          <circle cx="50" cy="58" r="23"/>
+        </g>
+        <g fill="#333" transform="translate(0,6)">
+          <circle cx="42" cy="58" r="2.6"/><circle cx="58" cy="58" r="2.6"/>
+          <path d="M47 66 q3 3 6 0" stroke="#c94f6d" stroke-width="1.6" fill="none"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="animal kitten" aria-hidden="true">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kitten">
+        <defs>
+          <radialGradient id="irisGrad" cx="30%" cy="35%">
+            <stop offset="0%" stop-color="#fff6de" />
+            <stop offset="45%" stop-color="#ffd69a" />
+            <stop offset="75%" stop-color="#ff9fb1" />
+            <stop offset="100%" stop-color="#c94f6d" />
+          </radialGradient>
+          <radialGradient id="irisShine" cx="40%" cy="30%">
+            <stop offset="0%" stop-color="#fff" stop-opacity="0.95" />
+            <stop offset="60%" stop-color="#fff" stop-opacity="0.25" />
+            <stop offset="100%" stop-color="#fff" stop-opacity="0" />
+          </radialGradient>
+          <radialGradient id="furGrad" cx="50%" cy="30%">
+            <stop offset="0%" stop-color="#fff" />
+            <stop offset="100%" stop-color="#fff5f6" />
+          </radialGradient>
+          <filter id="eyeShadow" x="-50%" y="-50%" width="200%" height="200%">
+            <feDropShadow dx="0" dy="1" stdDeviation="1.6" flood-color="#000" flood-opacity="0.08"/>
+          </filter>
+          <filter id="irisGlow" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="1" result="b"/>
+            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+        <!-- outer head -->
+        <g stroke="#e6dfe3" stroke-width="1.4" fill="#fff">
+          <path d="M50 18c-12-6-30 2-34 20-3 14 4 28 18 34 8 3 14 5 30 1 13-3 21-15 21-29 0-13-8-27-35-27z"/>
+        </g>
+        <!-- ears -->
+        <g>
+          <path d="M30 23 L22 8 L36 20 Z" fill="#fff" stroke="#e6dfe3" stroke-width="1.2"/>
+          <path d="M70 23 L78 8 L64 20 Z" fill="#fff" stroke="#e6dfe3" stroke-width="1.2"/>
+          <path d="M29 23 L26 15 L34 21 Z" fill="#ffd6e0" opacity="0.95"/>
+          <path d="M71 23 L74 15 L66 21 Z" fill="#ffd6e0" opacity="0.95"/>
+        </g>
+        <!-- face details -->
+        <g transform="translate(0,6)">
+          <ellipse cx="50" cy="46" rx="26" ry="18" fill="#fff8f8" opacity="0.95" />
+          <!-- eyes -->
+          <g class="eyes" filter="url(#eyeShadow)">
+            <!-- eye whites -->
+            <ellipse cx="40" cy="49" rx="9.2" ry="7.6" fill="#fff" />
+            <ellipse cx="60" cy="49" rx="9.2" ry="7.6" fill="#fff" />
+
+            <!-- gradient irises -->
+            <ellipse cx="40" cy="49" rx="6" ry="6" fill="url(#irisGrad)" filter="url(#irisGlow)" />
+            <ellipse cx="60" cy="49" rx="6" ry="6" fill="url(#irisGrad)" filter="url(#irisGlow)" />
+
+            <!-- pupils (slightly vertical for a kitten look) -->
+            <ellipse cx="40" cy="49" rx="1.9" ry="3.1" fill="#111" />
+            <ellipse cx="60" cy="49" rx="1.9" ry="3.1" fill="#111" />
+
+            <!-- large glossy highlights -->
+            <path d="M34.8 45 q4 -3 6 0 q-2 3 -6 0z" fill="url(#irisShine)" opacity="0.95" />
+            <path d="M54.8 45 q4 -3 6 0 q-2 3 -6 0z" fill="url(#irisShine)" opacity="0.95" />
+            <circle cx="38.8" cy="47.2" r="1.6" fill="#fff" opacity="0.98" />
+            <circle cx="58.8" cy="47.2" r="1.6" fill="#fff" opacity="0.98" />
+
+            <!-- small secondary highlight -->
+            <circle cx="42.5" cy="50.5" r="0.7" fill="#fff" opacity="0.88" />
+            <circle cx="62.5" cy="50.5" r="0.7" fill="#fff" opacity="0.88" />
+
+            <!-- sparkling stars -->
+            <g class="sparkle" transform="translate(44,44)">
+              <polygon points="0,-2 0.6,-0.2 2,-0.2 0.9,0.4 1.3,2 0,0.9 -1.3,2 -0.9,0.4 -2,-0.2 -0.6,-0.2" fill="#fff" opacity="0.95" />
+            </g>
+            <g class="sparkle" transform="translate(64,44)">
+              <polygon points="0,-2 0.6,-0.2 2,-0.2 0.9,0.4 1.3,2 0,0.9 -1.3,2 -0.9,0.4 -2,-0.2 -0.6,-0.2" fill="#fff" opacity="0.95" />
+            </g>
+
+            <!-- eyelashes for added prettiness -->
+            <path d="M30 42 q6 -6 10 -4" stroke="#6b4350" stroke-width="0.9" stroke-linecap="round" opacity="0.95" />
+            <path d="M70 42 q-6 -6 -10 -4" stroke="#6b4350" stroke-width="0.9" stroke-linecap="round" opacity="0.95" />
+
+            <!-- eyelid (animated via CSS to blink) -->
+            <path class="eyelid" d="M30 44 q10 -8 20 -2 q10 6 20 2" fill="#fff8f8" opacity="0.98" />
+          </g>
+          <!-- nose & mouth -->
+          <path d="M50 60 q2 2 4 0" stroke="#c94f6d" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+          <path d="M50 60 q-3 4 -6 4 q3 3 6 3 q3 0 6-3 q-3 0 -6-4z" fill="#f6d0d8" stroke="#e6dfe3" stroke-width="0.8"/>
+          <!-- whiskers -->
+          <path d="M28 58 h14" stroke="#8b6f76" stroke-width="0.9" opacity="0.9" stroke-linecap="round"/>
+          <path d="M28 62 h14" stroke="#8b6f76" stroke-width="0.8" opacity="0.7" stroke-linecap="round"/>
+          <path d="M72 58 h-14" stroke="#8b6f76" stroke-width="0.9" opacity="0.9" stroke-linecap="round"/>
+          <path d="M72 62 h-14" stroke="#8b6f76" stroke-width="0.8" opacity="0.7" stroke-linecap="round"/>
+          <!-- subtle cheek shading -->
+          <ellipse cx="38" cy="60" rx="4" ry="2.2" fill="#ffeef3" opacity="0.6" />
+          <ellipse cx="62" cy="60" rx="4" ry="2.2" fill="#ffeef3" opacity="0.6" />
+        </g>
+      </svg>
+    </div>
+
+  </div> 
+</div>
+
+<audio id="bgAudio" loop crossorigin="anonymous" src="assets/assets music/music.mp3"></audio>
+
+<!-- small prompt to enable audible sound when autoplay is blocked or muted -->
+<div id="enableSound" class="enable-sound" aria-live="polite" hidden>
+  <div class="enable-sound-inner">
+    <p>Tap to enable sound for the romantic track</p>
+    <button id="enableSoundBtn" class="btn primary">Enable sound 🔊</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body> 
+</html>
